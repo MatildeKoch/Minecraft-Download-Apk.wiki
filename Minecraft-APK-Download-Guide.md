@@ -11,8 +11,9 @@ Follow these steps to download the official Minecraft APK for Android devices.
 **Step 1:** Visit the Official Minecraft Website
 The safest way to get the Minecraft APK is to visit the official Minecraft website or the Google Play Store.
 
-[Minecraft Official Website](https://www.minecraftapks.com/)
-Google Play Store
+1. [Minecraft Official Website](https://www.minecraftapks.com/)
+
+1. Google Play Store
 
 **Step 2:** Purchase Minecraft (if you haven't already)
 If you don’t already own Minecraft, you will need to purchase the game. You can do so through the Google Play Store or other official platforms.
