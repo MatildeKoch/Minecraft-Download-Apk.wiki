@@ -13,6 +13,7 @@ The safest way to get the Minecraft APK is to visit the official Minecraft websi
 
 [Minecraft Official Website](https://www.minecraftapks.com/)
 Google Play Store
+
 **Step 2:** Purchase Minecraft (if you haven't already)
 If you don’t already own Minecraft, you will need to purchase the game. You can do so through the Google Play Store or other official platforms.
 
